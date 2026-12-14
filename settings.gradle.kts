@@ -1,1 +1,1 @@
-rootProject.name = "KrnlKMP"
+rootProject.name = "krnl-kmp"
